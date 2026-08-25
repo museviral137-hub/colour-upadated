@@ -11,7 +11,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.example.model.NutritionGoal
-import com.example.repository.FakeAuthRepository
+import com.example.repository.SupabaseAuthRepository
 import com.example.repository.FakeNutritionRepository
 import com.example.repository.GoalManager
 import com.example.ui.screens.AICoachScreen
@@ -68,7 +68,7 @@ fun AppNavGraph(
     navController: NavHostController = rememberNavController(),
     startDestination: String = Screen.Splash.route
 ) {
-    val authRepository = remember { FakeAuthRepository() }
+    val authRepository = remember { SupabaseAuthRepository() }
     val nutritionRepository = remember { FakeNutritionRepository() }
 
     NavHost(

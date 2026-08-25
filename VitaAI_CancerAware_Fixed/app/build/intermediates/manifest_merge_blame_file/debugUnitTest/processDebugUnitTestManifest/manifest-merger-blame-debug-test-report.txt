@@ -1,0 +1,318 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.aistudio.ainutritioncoach.ntrnc" >
+4
+5    <uses-sdk
+5-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:6:5-8:41
+6        android:minSdkVersion="24"
+6-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:7:9-35
+7        android:targetSdkVersion="36" />
+7-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:8:9-38
+8
+9    <uses-permission android:name="android.permission.INTERNET" />
+9-->[com.google.android.recaptcha:recaptcha:18.7.1] /home/codespace/.gradle/caches/9.4.0/transforms/bd7924f2520265ac7e5dbf06f7808dac/transformed/recaptcha-18.7.1/AndroidManifest.xml:7:5-67
+9-->[com.google.android.recaptcha:recaptcha:18.7.1] /home/codespace/.gradle/caches/9.4.0/transforms/bd7924f2520265ac7e5dbf06f7808dac/transformed/recaptcha-18.7.1/AndroidManifest.xml:7:22-64
+10    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+10-->[com.google.android.recaptcha:recaptcha:18.7.1] /home/codespace/.gradle/caches/9.4.0/transforms/bd7924f2520265ac7e5dbf06f7808dac/transformed/recaptcha-18.7.1/AndroidManifest.xml:8:5-79
+10-->[com.google.android.recaptcha:recaptcha:18.7.1] /home/codespace/.gradle/caches/9.4.0/transforms/bd7924f2520265ac7e5dbf06f7808dac/transformed/recaptcha-18.7.1/AndroidManifest.xml:8:22-76
+11    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+11-->[com.google.android.recaptcha:recaptcha:18.7.1] /home/codespace/.gradle/caches/9.4.0/transforms/bd7924f2520265ac7e5dbf06f7808dac/transformed/recaptcha-18.7.1/AndroidManifest.xml:9:5-98
+11-->[com.google.android.recaptcha:recaptcha:18.7.1] /home/codespace/.gradle/caches/9.4.0/transforms/bd7924f2520265ac7e5dbf06f7808dac/transformed/recaptcha-18.7.1/AndroidManifest.xml:9:22-95
+12
+13    <permission
+13-->[androidx.core:core:1.18.0] /home/codespace/.gradle/caches/9.4.0/transforms/c44310ffb00b618ccfb44ef6821b65b6/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+14        android:name="com.aistudio.ainutritioncoach.ntrnc.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.18.0] /home/codespace/.gradle/caches/9.4.0/transforms/c44310ffb00b618ccfb44ef6821b65b6/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.18.0] /home/codespace/.gradle/caches/9.4.0/transforms/c44310ffb00b618ccfb44ef6821b65b6/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.aistudio.ainutritioncoach.ntrnc.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.18.0] /home/codespace/.gradle/caches/9.4.0/transforms/c44310ffb00b618ccfb44ef6821b65b6/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.18.0] /home/codespace/.gradle/caches/9.4.0/transforms/c44310ffb00b618ccfb44ef6821b65b6/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+18    <uses-permission android:name="android.permission.REORDER_TASKS" />
+18-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:24:5-72
+18-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:24:22-69
+19
+20    <queries>
+20-->[androidx.test:runner:1.5.2] /home/codespace/.gradle/caches/9.4.0/transforms/8673233adbb092a4825682da62ac62ea/transformed/runner-1.5.2/AndroidManifest.xml:24:5-28:15
+21        <package android:name="androidx.test.orchestrator" />
+21-->[androidx.test:runner:1.5.2] /home/codespace/.gradle/caches/9.4.0/transforms/8673233adbb092a4825682da62ac62ea/transformed/runner-1.5.2/AndroidManifest.xml:25:9-62
+21-->[androidx.test:runner:1.5.2] /home/codespace/.gradle/caches/9.4.0/transforms/8673233adbb092a4825682da62ac62ea/transformed/runner-1.5.2/AndroidManifest.xml:25:18-59
+22        <package android:name="androidx.test.services" />
+22-->[androidx.test:runner:1.5.2] /home/codespace/.gradle/caches/9.4.0/transforms/8673233adbb092a4825682da62ac62ea/transformed/runner-1.5.2/AndroidManifest.xml:26:9-58
+22-->[androidx.test:runner:1.5.2] /home/codespace/.gradle/caches/9.4.0/transforms/8673233adbb092a4825682da62ac62ea/transformed/runner-1.5.2/AndroidManifest.xml:26:18-55
+23        <package android:name="com.google.android.apps.common.testing.services" />
+23-->[androidx.test:runner:1.5.2] /home/codespace/.gradle/caches/9.4.0/transforms/8673233adbb092a4825682da62ac62ea/transformed/runner-1.5.2/AndroidManifest.xml:27:9-83
+23-->[androidx.test:runner:1.5.2] /home/codespace/.gradle/caches/9.4.0/transforms/8673233adbb092a4825682da62ac62ea/transformed/runner-1.5.2/AndroidManifest.xml:27:18-80
+24    </queries>
+25
+26    <application
+26-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:10:5-30:19
+27        android:allowBackup="true"
+27-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:11:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.18.0] /home/codespace/.gradle/caches/9.4.0/transforms/c44310ffb00b618ccfb44ef6821b65b6/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+29        android:dataExtractionRules="@xml/data_extraction_rules"
+29-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:12:9-65
+30        android:debuggable="true"
+31        android:fullBackupContent="@xml/backup_rules"
+31-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:13:9-54
+32        android:icon="@mipmap/ic_launcher"
+32-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:14:9-43
+33        android:label="@string/app_name"
+33-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:15:9-41
+34        android:roundIcon="@mipmap/ic_launcher_round"
+34-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:16:9-54
+35        android:supportsRtl="true"
+35-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:17:9-35
+36        android:theme="@style/Theme.MyApplication" >
+36-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:18:9-51
+37        <activity
+37-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:19:9-29:20
+38            android:name="com.example.MainActivity"
+38-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:20:13-52
+39            android:exported="true"
+39-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:21:13-36
+40            android:label="@string/app_name"
+40-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:22:13-45
+41            android:theme="@style/Theme.MyApplication" >
+41-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:23:13-55
+42            <intent-filter>
+42-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:24:13-28:29
+43                <action android:name="android.intent.action.MAIN" />
+43-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:25:17-69
+43-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:25:25-66
+44
+45                <category android:name="android.intent.category.LAUNCHER" />
+45-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:27:17-77
+45-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:27:27-74
+46            </intent-filter>
+47        </activity>
+48        <activity
+48-->[androidx.compose.ui:ui-tooling-android:1.7.2] /home/codespace/.gradle/caches/9.4.0/transforms/6efbec78b65471949eedbd1a9e1e3cee/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+49            android:name="androidx.compose.ui.tooling.PreviewActivity"
+49-->[androidx.compose.ui:ui-tooling-android:1.7.2] /home/codespace/.gradle/caches/9.4.0/transforms/6efbec78b65471949eedbd1a9e1e3cee/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+50            android:exported="true" />
+50-->[androidx.compose.ui:ui-tooling-android:1.7.2] /home/codespace/.gradle/caches/9.4.0/transforms/6efbec78b65471949eedbd1a9e1e3cee/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+51        <activity
+51-->[androidx.compose.ui:ui-test-manifest:1.7.2] /home/codespace/.gradle/caches/9.4.0/transforms/c42f8b90b507fcd0fdfc1ab80e9e18a4/transformed/ui-test-manifest-1.7.2/AndroidManifest.xml:23:9-25:39
+52            android:name="androidx.activity.ComponentActivity"
+52-->[androidx.compose.ui:ui-test-manifest:1.7.2] /home/codespace/.gradle/caches/9.4.0/transforms/c42f8b90b507fcd0fdfc1ab80e9e18a4/transformed/ui-test-manifest-1.7.2/AndroidManifest.xml:24:13-63
+53            android:exported="true" />
+53-->[androidx.compose.ui:ui-test-manifest:1.7.2] /home/codespace/.gradle/caches/9.4.0/transforms/c42f8b90b507fcd0fdfc1ab80e9e18a4/transformed/ui-test-manifest-1.7.2/AndroidManifest.xml:25:13-36
+54
+55        <service
+55-->[com.google.firebase:firebase-appcheck-recaptcha:19.0.0] /home/codespace/.gradle/caches/9.4.0/transforms/76f5c9dcaaef97b8e9bfc83c2804b38e/transformed/firebase-appcheck-recaptcha-19.0.0/AndroidManifest.xml:21:9-27:19
+56            android:name="com.google.firebase.components.ComponentDiscoveryService"
+56-->[com.google.firebase:firebase-appcheck-recaptcha:19.0.0] /home/codespace/.gradle/caches/9.4.0/transforms/76f5c9dcaaef97b8e9bfc83c2804b38e/transformed/firebase-appcheck-recaptcha-19.0.0/AndroidManifest.xml:22:13-84
+57            android:directBootAware="true"
+57-->[com.google.firebase:firebase-common:22.1.0] /home/codespace/.gradle/caches/9.4.0/transforms/10757edb8145f539f1c6a3ce4107dea6/transformed/firebase-common-22.1.0/AndroidManifest.xml:32:13-43
+58            android:exported="false" >
+58-->[com.google.firebase:firebase-appcheck-recaptcha:19.0.0] /home/codespace/.gradle/caches/9.4.0/transforms/76f5c9dcaaef97b8e9bfc83c2804b38e/transformed/firebase-appcheck-recaptcha-19.0.0/AndroidManifest.xml:23:13-37
+59            <meta-data
+59-->[com.google.firebase:firebase-appcheck-recaptcha:19.0.0] /home/codespace/.gradle/caches/9.4.0/transforms/76f5c9dcaaef97b8e9bfc83c2804b38e/transformed/firebase-appcheck-recaptcha-19.0.0/AndroidManifest.xml:24:13-26:85
+60                android:name="com.google.firebase.components:com.google.firebase.appcheck.recaptcha.FirebaseAppCheckRecaptchaRegistrar"
+60-->[com.google.firebase:firebase-appcheck-recaptcha:19.0.0] /home/codespace/.gradle/caches/9.4.0/transforms/76f5c9dcaaef97b8e9bfc83c2804b38e/transformed/firebase-appcheck-recaptcha-19.0.0/AndroidManifest.xml:25:17-136
+61                android:value="com.google.firebase.components.ComponentRegistrar" />
+61-->[com.google.firebase:firebase-appcheck-recaptcha:19.0.0] /home/codespace/.gradle/caches/9.4.0/transforms/76f5c9dcaaef97b8e9bfc83c2804b38e/transformed/firebase-appcheck-recaptcha-19.0.0/AndroidManifest.xml:26:17-82
+62            <meta-data
+62-->[com.google.firebase:firebase-ai:17.13.0] /home/codespace/.gradle/caches/9.4.0/transforms/7d605f8bf4572008020d398ebd78ad59/transformed/firebase-ai-17.13.0/AndroidManifest.xml:31:13-33:85
+63                android:name="com.google.firebase.components:com.google.firebase.ai.FirebaseAIRegistrar"
+63-->[com.google.firebase:firebase-ai:17.13.0] /home/codespace/.gradle/caches/9.4.0/transforms/7d605f8bf4572008020d398ebd78ad59/transformed/firebase-ai-17.13.0/AndroidManifest.xml:32:17-105
+64                android:value="com.google.firebase.components.ComponentRegistrar" />
+64-->[com.google.firebase:firebase-ai:17.13.0] /home/codespace/.gradle/caches/9.4.0/transforms/7d605f8bf4572008020d398ebd78ad59/transformed/firebase-ai-17.13.0/AndroidManifest.xml:33:17-82
+65            <meta-data
+65-->[com.google.firebase:firebase-appcheck:19.2.0] /home/codespace/.gradle/caches/9.4.0/transforms/296e71501695dc2bf99a61b351b6a01a/transformed/firebase-appcheck-19.2.0/AndroidManifest.xml:25:13-27:85
+66                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar"
+66-->[com.google.firebase:firebase-appcheck:19.2.0] /home/codespace/.gradle/caches/9.4.0/transforms/296e71501695dc2bf99a61b351b6a01a/transformed/firebase-appcheck-19.2.0/AndroidManifest.xml:26:17-120
+67                android:value="com.google.firebase.components.ComponentRegistrar" />
+67-->[com.google.firebase:firebase-appcheck:19.2.0] /home/codespace/.gradle/caches/9.4.0/transforms/296e71501695dc2bf99a61b351b6a01a/transformed/firebase-appcheck-19.2.0/AndroidManifest.xml:27:17-82
+68            <meta-data
+68-->[com.google.firebase:firebase-appcheck:19.2.0] /home/codespace/.gradle/caches/9.4.0/transforms/296e71501695dc2bf99a61b351b6a01a/transformed/firebase-appcheck-19.2.0/AndroidManifest.xml:28:13-30:85
+69                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar"
+69-->[com.google.firebase:firebase-appcheck:19.2.0] /home/codespace/.gradle/caches/9.4.0/transforms/296e71501695dc2bf99a61b351b6a01a/transformed/firebase-appcheck-19.2.0/AndroidManifest.xml:29:17-117
+70                android:value="com.google.firebase.components.ComponentRegistrar" />
+70-->[com.google.firebase:firebase-appcheck:19.2.0] /home/codespace/.gradle/caches/9.4.0/transforms/296e71501695dc2bf99a61b351b6a01a/transformed/firebase-appcheck-19.2.0/AndroidManifest.xml:30:17-82
+71            <meta-data
+71-->[com.google.firebase:firebase-common:22.1.0] /home/codespace/.gradle/caches/9.4.0/transforms/10757edb8145f539f1c6a3ce4107dea6/transformed/firebase-common-22.1.0/AndroidManifest.xml:35:13-37:85
+72                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+72-->[com.google.firebase:firebase-common:22.1.0] /home/codespace/.gradle/caches/9.4.0/transforms/10757edb8145f539f1c6a3ce4107dea6/transformed/firebase-common-22.1.0/AndroidManifest.xml:36:17-109
+73                android:value="com.google.firebase.components.ComponentRegistrar" />
+73-->[com.google.firebase:firebase-common:22.1.0] /home/codespace/.gradle/caches/9.4.0/transforms/10757edb8145f539f1c6a3ce4107dea6/transformed/firebase-common-22.1.0/AndroidManifest.xml:37:17-82
+74        </service>
+75
+76        <activity
+76-->[com.google.android.gms:play-services-base:18.9.0] /home/codespace/.gradle/caches/9.4.0/transforms/1b910f46c706b44401aad8efd01d69ad/transformed/play-services-base-18.9.0/AndroidManifest.xml:20:9-22:45
+77            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+77-->[com.google.android.gms:play-services-base:18.9.0] /home/codespace/.gradle/caches/9.4.0/transforms/1b910f46c706b44401aad8efd01d69ad/transformed/play-services-base-18.9.0/AndroidManifest.xml:20:19-85
+78            android:exported="false"
+78-->[com.google.android.gms:play-services-base:18.9.0] /home/codespace/.gradle/caches/9.4.0/transforms/1b910f46c706b44401aad8efd01d69ad/transformed/play-services-base-18.9.0/AndroidManifest.xml:22:19-43
+79            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+79-->[com.google.android.gms:play-services-base:18.9.0] /home/codespace/.gradle/caches/9.4.0/transforms/1b910f46c706b44401aad8efd01d69ad/transformed/play-services-base-18.9.0/AndroidManifest.xml:21:19-78
+80
+81        <provider
+81-->[com.google.firebase:firebase-common:22.1.0] /home/codespace/.gradle/caches/9.4.0/transforms/10757edb8145f539f1c6a3ce4107dea6/transformed/firebase-common-22.1.0/AndroidManifest.xml:23:9-28:39
+82            android:name="com.google.firebase.provider.FirebaseInitProvider"
+82-->[com.google.firebase:firebase-common:22.1.0] /home/codespace/.gradle/caches/9.4.0/transforms/10757edb8145f539f1c6a3ce4107dea6/transformed/firebase-common-22.1.0/AndroidManifest.xml:24:13-77
+83            android:authorities="com.aistudio.ainutritioncoach.ntrnc.firebaseinitprovider"
+83-->[com.google.firebase:firebase-common:22.1.0] /home/codespace/.gradle/caches/9.4.0/transforms/10757edb8145f539f1c6a3ce4107dea6/transformed/firebase-common-22.1.0/AndroidManifest.xml:25:13-72
+84            android:directBootAware="true"
+84-->[com.google.firebase:firebase-common:22.1.0] /home/codespace/.gradle/caches/9.4.0/transforms/10757edb8145f539f1c6a3ce4107dea6/transformed/firebase-common-22.1.0/AndroidManifest.xml:26:13-43
+85            android:exported="false"
+85-->[com.google.firebase:firebase-common:22.1.0] /home/codespace/.gradle/caches/9.4.0/transforms/10757edb8145f539f1c6a3ce4107dea6/transformed/firebase-common-22.1.0/AndroidManifest.xml:27:13-37
+86            android:initOrder="100" />
+86-->[com.google.firebase:firebase-common:22.1.0] /home/codespace/.gradle/caches/9.4.0/transforms/10757edb8145f539f1c6a3ce4107dea6/transformed/firebase-common-22.1.0/AndroidManifest.xml:28:13-36
+87
+88        <service
+88-->[androidx.room:room-runtime-android:2.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/1ff691ca1ada390ab7eb42afec59bad2/transformed/room-runtime-release/AndroidManifest.xml:24:9-28:63
+89            android:name="androidx.room.MultiInstanceInvalidationService"
+89-->[androidx.room:room-runtime-android:2.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/1ff691ca1ada390ab7eb42afec59bad2/transformed/room-runtime-release/AndroidManifest.xml:25:13-74
+90            android:directBootAware="true"
+90-->[androidx.room:room-runtime-android:2.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/1ff691ca1ada390ab7eb42afec59bad2/transformed/room-runtime-release/AndroidManifest.xml:26:13-43
+91            android:exported="false" />
+91-->[androidx.room:room-runtime-android:2.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/1ff691ca1ada390ab7eb42afec59bad2/transformed/room-runtime-release/AndroidManifest.xml:27:13-37
+92
+93        <activity
+93-->[io.github.takahirom.roborazzi:roborazzi:1.59.0] /home/codespace/.gradle/caches/9.4.0/transforms/0da07923ec0793aed9c8aa1347be6012/transformed/roborazzi-1.59.0/AndroidManifest.xml:8:9-10:64
+94            android:name="com.github.takahirom.roborazzi.RoborazziTransparentActivity"
+94-->[io.github.takahirom.roborazzi:roborazzi:1.59.0] /home/codespace/.gradle/caches/9.4.0/transforms/0da07923ec0793aed9c8aa1347be6012/transformed/roborazzi-1.59.0/AndroidManifest.xml:9:13-87
+95            android:theme="@style/RoborazziTransparentTheme" />
+95-->[io.github.takahirom.roborazzi:roborazzi:1.59.0] /home/codespace/.gradle/caches/9.4.0/transforms/0da07923ec0793aed9c8aa1347be6012/transformed/roborazzi-1.59.0/AndroidManifest.xml:10:13-61
+96        <activity android:name="com.github.takahirom.roborazzi.RoborazziActivity" />
+96-->[io.github.takahirom.roborazzi:roborazzi:1.59.0] /home/codespace/.gradle/caches/9.4.0/transforms/0da07923ec0793aed9c8aa1347be6012/transformed/roborazzi-1.59.0/AndroidManifest.xml:11:9-85
+96-->[io.github.takahirom.roborazzi:roborazzi:1.59.0] /home/codespace/.gradle/caches/9.4.0/transforms/0da07923ec0793aed9c8aa1347be6012/transformed/roborazzi-1.59.0/AndroidManifest.xml:11:19-82
+97
+98        <provider
+98-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/9.4.0/transforms/273491cd62d2db903935adc3bcb3d255/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+99            android:name="androidx.startup.InitializationProvider"
+99-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/9.4.0/transforms/273491cd62d2db903935adc3bcb3d255/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+100            android:authorities="com.aistudio.ainutritioncoach.ntrnc.androidx-startup"
+100-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/9.4.0/transforms/273491cd62d2db903935adc3bcb3d255/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+101            android:exported="false" >
+101-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/9.4.0/transforms/273491cd62d2db903935adc3bcb3d255/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+102            <meta-data
+102-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/9.4.0/transforms/273491cd62d2db903935adc3bcb3d255/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+103                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+103-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/9.4.0/transforms/273491cd62d2db903935adc3bcb3d255/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+104                android:value="androidx.startup" />
+104-->[androidx.emoji2:emoji2:1.3.0] /home/codespace/.gradle/caches/9.4.0/transforms/273491cd62d2db903935adc3bcb3d255/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+105            <meta-data
+105-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/codespace/.gradle/caches/9.4.0/transforms/be624c89ac538587cc1641ea92d6f51f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+106                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+106-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/codespace/.gradle/caches/9.4.0/transforms/be624c89ac538587cc1641ea92d6f51f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+107                android:value="androidx.startup" />
+107-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/codespace/.gradle/caches/9.4.0/transforms/be624c89ac538587cc1641ea92d6f51f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+108            <meta-data
+108-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+109                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+109-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+110                android:value="androidx.startup" />
+110-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+111        </provider>
+112
+113        <activity
+113-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:27:9-34:20
+114            android:name="androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity"
+114-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:28:13-99
+115            android:exported="true"
+115-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:29:13-36
+116            android:theme="@style/WhiteBackgroundTheme" >
+116-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:30:13-56
+117            <intent-filter android:priority="-100" >
+117-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:31:13-33:29
+117-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:31:28-51
+118                <category android:name="android.intent.category.LAUNCHER" />
+118-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:27:17-77
+118-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:27:27-74
+119            </intent-filter>
+120        </activity>
+121        <activity
+121-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:35:9-42:20
+122            android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity"
+122-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:36:13-95
+123            android:exported="true"
+123-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:37:13-36
+124            android:theme="@style/WhiteBackgroundTheme" >
+124-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:38:13-56
+125            <intent-filter android:priority="-100" >
+125-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:31:13-33:29
+125-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:31:28-51
+126                <category android:name="android.intent.category.LAUNCHER" />
+126-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:27:17-77
+126-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:27:27-74
+127            </intent-filter>
+128        </activity>
+129        <activity
+129-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:43:9-50:20
+130            android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity"
+130-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:44:13-103
+131            android:exported="true"
+131-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:45:13-36
+132            android:theme="@style/WhiteBackgroundDialogTheme" >
+132-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:46:13-62
+133            <intent-filter android:priority="-100" >
+133-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:31:13-33:29
+133-->[androidx.test:core:1.7.0] /home/codespace/.gradle/caches/9.4.0/transforms/4616db02276903695a55a8e74e020fab/transformed/core-1.7.0/AndroidManifest.xml:31:28-51
+134                <category android:name="android.intent.category.LAUNCHER" />
+134-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:27:17-77
+134-->/workspaces/colour-upadated/VitaAI_CancerAware_Fixed/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest16946739991257054.xml:27:27-74
+135            </intent-filter>
+136        </activity>
+137
+138        <receiver
+138-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+139            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+139-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+140            android:directBootAware="false"
+140-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+141            android:enabled="true"
+141-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+142            android:exported="true"
+142-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+143            android:permission="android.permission.DUMP" >
+143-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+144            <intent-filter>
+144-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+145                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+145-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+145-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+146            </intent-filter>
+147            <intent-filter>
+147-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+148                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+148-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+148-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+149            </intent-filter>
+150            <intent-filter>
+150-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+151                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+151-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+151-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+152            </intent-filter>
+153            <intent-filter>
+153-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+154                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+154-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+154-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/codespace/.gradle/caches/9.4.0/transforms/a864d7772bc1536bc07550880858767e/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+155            </intent-filter>
+156        </receiver>
+157
+158        <meta-data
+158-->[com.google.android.gms:play-services-basement:18.9.0] /home/codespace/.gradle/caches/9.4.0/transforms/c34622fab41edac25795318133d4061d/transformed/play-services-basement-18.9.0/AndroidManifest.xml:21:9-23:69
+159            android:name="com.google.android.gms.version"
+159-->[com.google.android.gms:play-services-basement:18.9.0] /home/codespace/.gradle/caches/9.4.0/transforms/c34622fab41edac25795318133d4061d/transformed/play-services-basement-18.9.0/AndroidManifest.xml:22:13-58
+160            android:value="@integer/google_play_services_version" /> <!-- The activities will be merged into the manifest of the hosting app. -->
+160-->[com.google.android.gms:play-services-basement:18.9.0] /home/codespace/.gradle/caches/9.4.0/transforms/c34622fab41edac25795318133d4061d/transformed/play-services-basement-18.9.0/AndroidManifest.xml:23:13-66
+161        <activity
+161-->[com.google.android.play:core-common:2.0.4] /home/codespace/.gradle/caches/9.4.0/transforms/3e63ef30270659c62dddd00fe51a8909/transformed/core-common-2.0.4/AndroidManifest.xml:14:9-18:65
+162            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+162-->[com.google.android.play:core-common:2.0.4] /home/codespace/.gradle/caches/9.4.0/transforms/3e63ef30270659c62dddd00fe51a8909/transformed/core-common-2.0.4/AndroidManifest.xml:15:13-93
+163            android:exported="false"
+163-->[com.google.android.play:core-common:2.0.4] /home/codespace/.gradle/caches/9.4.0/transforms/3e63ef30270659c62dddd00fe51a8909/transformed/core-common-2.0.4/AndroidManifest.xml:16:13-37
+164            android:stateNotNeeded="true"
+164-->[com.google.android.play:core-common:2.0.4] /home/codespace/.gradle/caches/9.4.0/transforms/3e63ef30270659c62dddd00fe51a8909/transformed/core-common-2.0.4/AndroidManifest.xml:17:13-42
+165            android:theme="@style/Theme.PlayCore.Transparent" />
+165-->[com.google.android.play:core-common:2.0.4] /home/codespace/.gradle/caches/9.4.0/transforms/3e63ef30270659c62dddd00fe51a8909/transformed/core-common-2.0.4/AndroidManifest.xml:18:13-62
+166    </application>
+167
+168</manifest>
